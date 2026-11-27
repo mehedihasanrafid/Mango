@@ -1,0 +1,69 @@
+---
+interface Props {
+  lang?: 'bn' | 'en';
+}
+const { lang = 'bn' } = Astro.props;
+const isEn = lang === 'en';
+---
+
+<section id="promise" class="py-12 sm:py-16 orchard-gradient text-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-bold uppercase tracking-wider text-amber-300">
+        {isEn ? 'From Barind Orchards to Dhaka Doorstep' : 'বরেন্দ্রর বাগান থেকে ঢাকা হোম ডেলিভারি'}
+      </span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">
+        {isEn ? 'Why Barendra Aam Is Pure & Trusted' : 'কেন বরেন্দ্র আম সেরা ও নিরাপদ?'}
+      </h2>
+      <p class="text-sm text-emerald-100 mt-2">
+        {isEn
+          ? 'Every crate is hand-sorted at our Rajshahi orchards and naturally cushioned so the authentic Barind aroma arrives intact in Dhaka.'
+          : 'প্রতিটি ক্যারেট রাজশাহীর বরেন্দ্র বাগানেই বাছাই করে প্রাকৃতিক উপায়ে প্যাকিং করা হয় যেন ঢাকায় পৌঁছানো পর্যন্ত আমের ঘ্রাণ ও স্বাদ অটুট থাকে।'}
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/15">
+        <div class="w-11 h-11 rounded-xl bg-amber-400 text-emerald-950 flex items-center justify-center font-extrabold text-lg mb-4">
+          {isEn ? '1' : '১'}
+        </div>
+        <h3 class="font-bold text-lg mb-2">
+          {isEn ? 'Picked Strictly on Schedule' : 'নির্ধারিত দিনে সংগ্রহ'}
+        </h3>
+        <p class="text-sm text-emerald-100 leading-relaxed">
+          {isEn
+            ? 'Harvested at dawn with stem intact strictly on or after the official 2026 Rajshahi District Administration maturity dates.'
+            : 'প্রতিটি জাতের সরকারি পরিপক্বতার তারিখ অনুযায়ী ভোরবেলা বোঁটাসহ আম পাড়া হয়, ফলে আম ভেতরে প্রাকৃতিকভাবেই মিষ্টি থাকে।'}
+        </p>
+      </div>
+
+      <div class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/15">
+        <div class="w-11 h-11 rounded-xl bg-amber-400 text-emerald-950 flex items-center justify-center font-extrabold text-lg mb-4">
+          {isEn ? '2' : '২'}
+        </div>
+        <h3 class="font-bold text-lg mb-2">
+          {isEn ? '100% Carbide & Formalin Free' : 'কার্বাইড ও ফরমালিন মুক্ত'}
+        </h3>
+        <p class="text-sm text-emerald-100 leading-relaxed">
+          {isEn
+            ? 'Zero calcium carbide, ethephon, or formalin. Naturally ripens inside paper-cushioned breathable 10 kg and 20 kg crates.'
+            : 'কোনো ক্যালসিয়াম কার্বাইড, ইথেফন বা ফরমালিন ব্যবহার করা হয় না। কাগজে মোড়ানো বাতাস চলাচলযোগ্য ১০ ও ২০ কেজি ক্যারেটে প্রাকৃতিকভাবে পাকে।'}
+        </p>
+      </div>
+
+      <div class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/15">
+        <div class="w-11 h-11 rounded-xl bg-amber-400 text-emerald-950 flex items-center justify-center font-extrabold text-lg mb-4">
+          {isEn ? '3' : '৩'}
+        </div>
+        <h3 class="font-bold text-lg mb-2">
+          {isEn ? '24–48 Hour Dhaka Delivery' : '২৪–৪৮ ঘণ্টায় ঢাকায় ডেলিভারি'}
+        </h3>
+        <p class="text-sm text-emerald-100 leading-relaxed">
+          {isEn
+            ? 'Direct home & corporate delivery across Dhanmondi, Gulshan, Banani, Uttara, Mirpur, Motijheel, Bashundhara, and Old Dhaka.'
+            : 'ধানমন্ডি, গুলশান, বনানী, উত্তরা, মিরপুর, মতিঝিল, বসুন্ধরা ও পুরান ঢাকাসহ পুরো ঢাকা মেট্রোতে সরাসরি হোম ও কর্পোরেট ডেলিভারি।'}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

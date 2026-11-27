@@ -1,0 +1,67 @@
+---
+interface Props {
+  lang?: 'bn' | 'en';
+}
+const { lang = 'bn' } = Astro.props;
+const isEn = lang === 'en';
+---
+
+<footer class="bg-[#123B28] text-emerald-100/80 py-12 border-t-2 border-[#111827] no-print">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-8">
+    <div class="md:col-span-5 space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded bg-[#E89B25] border border-[#111827] flex items-center justify-center text-[#111827] font-extrabold text-base">
+          🥭
+        </span>
+        <div>
+          <p class="font-extrabold text-white text-base tracking-tight">
+            {isEn ? 'Barendra Aam' : 'বরেন্দ্র আম (Barendra Aam)'}
+          </p>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+            Rajshahi Barind → Dhaka Direct
+          </p>
+        </div>
+      </div>
+      <p class="text-sm text-emerald-100/70 leading-relaxed max-w-sm">
+        {isEn
+          ? '100% carbide & formalin free tree-ripened mangoes harvested on official 2026 maturity dates and delivered in breathable 10 kg & 20 kg crates.'
+          : '১০০% কার্বাইড ও ফরমালিন মুক্ত গাছপাকা রাজশাহীর বরেন্দ্র আম। সরকারি সূচি মেনে ১০ ও ২০ কেজির নিরাপদ ক্যারেটে ২৪–৪৮ ঘণ্টায় ঢাকায় হোম ডেলিভারি।'}
+      </p>
+    </div>
+
+    <div class="md:col-span-3 space-y-2.5 text-sm">
+      <p class="font-bold text-white text-xs uppercase tracking-wider">
+        {isEn ? 'Navigation' : 'নেভিগেশন'}
+      </p>
+      <ul class="space-y-2">
+        <li><a href="/#varieties" class="hover:text-amber-300 transition">{isEn ? 'Mango Varieties' : 'আমের কালেকশন'}</a></li>
+        <li><a href="/#calendar" class="hover:text-amber-300 transition">{isEn ? '2026 Harvest Calendar' : '২০২৬ আম ক্যালেন্ডার'}</a></li>
+        <li><a href="/track" class="text-amber-300 font-semibold hover:underline">{isEn ? 'Live Crate Tracker' : 'লাইভ অর্ডার ট্র্যাকিং'}</a></li>
+        <li><a href="/admin" class="text-emerald-200 font-semibold hover:text-amber-300 transition">{isEn ? 'Admin Portal →' : 'অ্যাডমিন পোর্টাল →'}</a></li>
+      </ul>
+    </div>
+
+    <div class="md:col-span-4 space-y-2.5 text-sm">
+      <p class="font-bold text-white text-xs uppercase tracking-wider">
+        {isEn ? 'Language & Access' : 'ভাষা ও পোর্টাল'}
+      </p>
+      <div class="flex flex-wrap gap-2 pt-1">
+        <a
+          href={isEn ? '/bn' : '/en'}
+          class="inline-flex items-center px-3.5 py-1.5 rounded bg-[#0E2E1F] hover:bg-[#0B2418] text-white text-xs font-bold border border-[#111827] transition"
+        >
+          {isEn ? 'বাংলা ভার্সন' : 'English Version'}
+        </a>
+        <a
+          href="/admin"
+          class="inline-flex items-center px-3.5 py-1.5 rounded bg-[#E89B25] hover:bg-[#D98B16] text-[#111827] text-xs font-extrabold border border-[#111827] transition"
+        >
+          {isEn ? 'Admin Portal' : 'অ্যাডমিন পোর্টাল'}
+        </a>
+      </div>
+      <p class="text-xs text-emerald-100/55 pt-2">
+        © 2026 Barendra Aam. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>

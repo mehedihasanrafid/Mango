@@ -1,0 +1,26 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'পদ্মা অরচার্ড — রাজশাহীর খাঁটি আম সরাসরি ঢাকায়',
+  description = '১০০% কার্বাইড ও ফরমালিন মুক্ত রাজশাহীর গাছপাকা আম ১০ কেজি ও ২০ কেজির ক্যারেটে ঢাকায় হোম ডেলিভারি।',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="bn" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body class="antialiased pb-20 md:pb-0 selection:bg-amber-200 selection:text-emerald-950">
+    <slot />
+  </body>
+</html>

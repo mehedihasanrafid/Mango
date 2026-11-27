@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import OrderTrackerApp from '../components/OrderTrackerApp.jsx';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  lang="en"
+  title="Track Your Mango Crate — Barendra Aam (বরেন্দ্র আম)"
+  description="Live 4-step orchard-to-Dhaka crate tracking for Barendra Aam deliveries via Steadfast, Pathao, and RedX."
+>
+  <OrderTrackerApp client:load />
+  <Footer lang="en" />
+</Layout>

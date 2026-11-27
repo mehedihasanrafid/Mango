@@ -1,0 +1,14 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import StorefrontApp from '../../components/StorefrontApp.jsx';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout
+  lang="en"
+  title="Barendra Aam — Authentic Rajshahi Mangoes Direct to Dhaka"
+  description="100% carbide and formalin free tree-ripened Rajshahi Barind mangoes delivered to Dhaka in 10 kg and 20 kg breathable crates."
+>
+  <StorefrontApp client:load initialLang="en" />
+  <Footer lang="en" />
+</Layout>

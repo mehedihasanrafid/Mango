@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Noto Sans Bengali', 'Hind Siliguri', 'SolaimanLipi', system-ui, -apple-system, sans-serif;
+  background-color: #FDFBF7;
+  color: #1F2937;
+}
+
+.orchard-gradient {
+  background: linear-gradient(135deg, #1B4332 0%, #2D6A4F 100%);
+}
+
+.mango-badge {
+  background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+}

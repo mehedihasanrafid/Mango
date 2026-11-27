@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>বরেন্দ্র আম (Barendra Aam) — Rajshahi Orchard Direct to Dhaka</title>
+  <meta name="description" content="১০০% কেমিক্যাল ও ফরমালিন মুক্ত গাছপাকা রাজশাহীর হিমসাগর, ল্যাংড়া, গোপালভোগ ও আম্রপালি আম। ১০ ও ২০ কেজির নিরাপদ ক্যারেটে ২৪–৪৮ ঘণ্টায় সরাসরি ঢাকায় ডেলিভারি।">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥭</text></svg>">
+</head>
+<body>
+
+  <!-- Toast Stack -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- 1. Floating Glass Pill Navigation -->
+  <div class="nav-wrapper" id="navWrapper">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 22c4.5 0 8-3.5 8-8 0-4-2.5-7.5-6-9.5C12.5 3.6 11 2 11 2s-2.5 2-4 4.5C4.5 9 4 11.5 4 14c0 4.5 3.5 8 8 8Z"/><path d="M12 2c1.5 1 3 1 4.5 0"/></svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name" data-i18n-bn="বরেন্দ্র আম" data-i18n-en="Barendra Aam">বরেন্দ্র আম</span>
+          <span class="brand-sub" data-i18n-bn="রাজশাহী • ২০২৬ সংগ্রহ" data-i18n-en="Rajshahi • 2026 Harvest">রাজশাহী • ২০২৬ সংগ্রহ</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#craft" class="nav-link" data-i18n-bn="কেন বরেন্দ্র" data-i18n-en="Craft">কেন বরেন্দ্র</a></li>
+        <li><a href="#varieties" class="nav-link" data-i18n-bn="আমের কালেকশন" data-i18n-en="Varieties">আমের কালেকশন</a></li>
+        <li><a href="#calendar" class="nav-link" data-i18n-bn="২০২৬ ক্যালেন্ডার" data-i18n-en="2026 Calendar">২০২৬ ক্যালেন্ডার</a></li>
+        <li><a href="#journey" class="nav-link" data-i18n-bn="ডেলিভারি" data-i18n-en="Transit">ডেলিভারি</a></li>
+        <li><a href="#tracking" class="nav-link" data-i18n-bn="লাইভ ট্র্যাকিং" data-i18n-en="Track">লাইভ ট্র্যাকিং</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn-lang" id="langToggleBtn" onclick="toggleLanguage()" aria-label="Switch language">
+          <svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span id="langLabel">EN</span>
+        </button>
+
+        <button class="btn-cart-pill" onclick="openCartDrawer()" aria-label="Open Cart">
+          <svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          <span data-i18n-bn="ঝুড়ি" data-i18n-en="Crate">ঝুড়ি</span>
+          <span class="cart-badge-pill" id="navCartCount">0</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- 2. Cinematic Obsidian-Emerald Hero -->
+  <header class="hero">
+    <div class="hero-mesh"></div>
+    <div class="hero-grid-bg"></div>
+
+    <div class="container">
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <div class="hero-live-pill">
+            <span class="live-dot"></span>
+            <span data-i18n-bn="২০২৬ সরকারি সূচি • ব্যাচ #০৪ প্রি-বুকিং চলছে" data-i18n-en="Official 2026 Schedule • Batch #04 Pre-Booking Live">২০২৬ সরকারি সূচি • ব্যাচ #০৪ প্রি-বুকিং চলছে</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n-bn="গাছপাকা রাজশাহীর" data-i18n-en="Tree-Ripened Rajshahi">গাছপাকা রাজশাহীর</span>
+            <span class="text-gradient-gold" data-i18n-bn="খাঁটি বরেন্দ্র আম," data-i18n-en="Barind Mangoes,">খাঁটি বরেন্দ্র আম,</span><br>
+            <span data-i18n-bn="সরাসরি আপনার ঢাকায়।" data-i18n-en="Direct to Your Dhaka Door.">সরাসরি আপনার ঢাকায়।</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n-bn="কোনো কার্বাইড, ফরমালিন বা মধ্যস্বত্বভোগী নয়। রাজশাহীর শতবর্ষী বরেন্দ্র বাগান থেকে ভোরের আলোয় সংগ্রহ করে বাতাস চলাচলযোগ্য ১০ ও ২০ কেজির ক্যারেটে ২৪–৪৮ ঘণ্টায় সরাসরি আপনার বাসায় পৌঁছে দিচ্ছি।" data-i18n-en="Zero carbide, zero formalin, zero middlemen. Hand-harvested at dawn from heritage Barind orchards in Rajshahi and delivered to your Dhaka home in ventilated 10kg & 20kg crates within 24–48 hours.">
+            কোনো কার্বাইড, ফরমালিন বা মধ্যস্বত্বভোগী নয়। রাজশাহীর শতবর্ষী বরেন্দ্র বাগান থেকে ভোরের আলোয় সংগ্রহ করে বাতাস চলাচলযোগ্য ১০ ও ২০ কেজির ক্যারেটে ২৪–৪৮ ঘণ্টায় সরাসরি আপনার বাসায় পৌঁছে দিচ্ছি।
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#varieties" class="btn-gold">
+              <span data-i18n-bn="ক্যারেট অর্ডার করুন" data-i18n-en="Shop Harvest Crates">ক্যারেট অর্ডার করুন</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+
+            <a href="#tracking" class="btn-glass">
+              <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-i18n-bn="অর্ডার ট্র্যাক করুন" data-i18n-en="Track Delivery">অর্ডার ট্র্যাক করুন</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <span class="metric-val">০%</span>
+              <span class="metric-lbl" data-i18n-bn="কার্বাইড ও কেমিক্যাল" data-i18n-en="Chemicals & Carbide">কার্বাইড ও কেমিক্যাল</span>
+            </div>
+            <div>
+              <span class="metric-val">২৪–৪৮ঘঃ</span>
+              <span class="metric-lbl" data-i18n-bn="বাগান থেকে ঢাকা" data-i18n-en="Orchard to Dhaka">বাগান থেকে ঢাকা</span>
+            </div>
+            <div>
+              <span class="metric-val">১০০%</span>
+              <span class="metric-lbl" data-i18n-bn="ড্যামেজ রিপ্লেসমেন্ট" data-i18n-en="Damage Replacement">ড্যামেজ রিপ্লেসমেন্ট</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Orchard Stage -->
+        <div class="hero-stage">
+          <div class="stage-frame">
+            <div class="stage-viewport">
+              <img src="images/sliced-himsagar-mango.jpg" alt="GI Certified Himsagar Mango" class="stage-img" id="heroMainImg">
+              <div class="stage-vignette"></div>
+
+              <div class="stage-top-bar">
+                <span class="glass-chip" id="heroFloatingTag">ধাপ ০১ • জিআই ক্ষীরশাপাতি</span>
+                <span class="glass-chip glass-chip-gold">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span data-i18n-bn="ল্যাব টেস্টেড" data-i18n-en="Lab Verified">ল্যাব টেস্টেড</span>
+                </span>
+              </div>
+
+              <div class="stage-bottom-caption">
+                <p class="stage-caption-text" id="heroSlideCaption">গাঢ় সোনালি আঁশমুক্ত শাঁস এবং মধুর মতো প্রাকৃতিক মিষ্টি রসে ভরপুর খাঁটি জিআই হিমসাগর।</p>
+                <div class="brix-pill">
+                  <span class="brix-num" id="heroMetricVal">21.5°</span>
+                  <span class="brix-lbl" id="heroMetricLbl">BRIX SWEET</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="stage-thumbs">
+              <button class="stage-thumb active" data-slide="0" aria-label="Himsagar Slice">
+                <img src="images/sliced-himsagar-mango.jpg" alt="Himsagar">
+                <span data-i18n-bn="হিমসাগর" data-i18n-en="Himsagar">হিমসাগর</span>
+              </button>
+              <button class="stage-thumb" data-slide="1" aria-label="Dawn Basket">
+                <img src="images/orchard-basket-mangoes.jpg" alt="Dawn Basket">
+                <span data-i18n-bn="ভোরের ঝুড়ি" data-i18n-en="Dawn Pick">ভোরের ঝুড়ি</span>
+              </button>
+              <button class="stage-thumb" data-slide="2" aria-label="Tree Matured">
+                <img src="images/orchard-tree-mangoes.jpg" alt="Tree Matured">
+                <span data-i18n-bn="গাছপাকা" data-i18n-en="On Tree">গাছপাকা</span>
+              </button>
+              <button class="stage-thumb" data-slide="3" aria-label="Ventilated Crate">
+                <img src="images/packed-mango-crate.jpg" alt="Packed Crate">
+                <span data-i18n-bn="ক্যারেট প্যাক" data-i18n-en="Crate Pack">ক্যারেট প্যাক</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. Kinetic Marquee Strip -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">GI CERTIFIED HIMSAGAR <span class="marquee-star">✦</span></span>
+      <span class="marquee-item">১০০% কার্বাইড ও ফরমালিন মুক্ত <span class="marquee-star">✦</span></span>
+      <span class="marquee-item">24–48H RAJSHAHI TO DHAKA <span class="marquee-star">✦</span></span>
+      <span class="marquee-item">সঠিক ওজন ও অক্ষত ক্যারেট গ্যারান্টি <span class="marquee-star">✦</span></span>
+      <span class="marquee-item">OFFICIAL 2026 HARVEST CALENDAR <span class="marquee-star">✦</span></span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee-item">GI CERTIFIED HIMSAGAR <span class="marquee-star">✦</span></span>
+      <span class="marquee-item">১০০% কার্বাইড ও ফরমালিন মুক্ত <span class="marquee-star">✦</span></span>
+      <span class="marquee-item">24–48H RAJSHAHI TO DHAKA <span class="marquee-star">✦</span></span>
+      <span class="marquee-item">সঠিক ওজন ও অক্ষত ক্যারেট গ্যারান্টি <span class="marquee-star">✦</span></span>
+      <span class="marquee-item">OFFICIAL 2026 HARVEST CALENDAR <span class="marquee-star">✦</span></span>
+    </div>
+  </div>
+
+  <!-- 4. Modern Bento-Grid Craftsmanship -->
+  <section class="section" id="craft">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow" data-i18n-bn="বিশুদ্ধতার মানদণ্ড" data-i18n-en="The Barind Standard">বিশুদ্ধতার মানদণ্ড</span>
+        <h2 class="sec-title" data-i18n-bn="আমের জগতে আধুনিক স্বচ্ছতা ও শতভাগ সততা" data-i18n-en="Crafted for Pure Taste & Complete Transparency">আমের জগতে আধুনিক স্বচ্ছতা ও শতভাগ সততা</h2>
+        <p class="sec-desc" data-i18n-bn="প্রতিটি ক্যারেট বাগান থেকে সংগ্রহ, গ্রেডিং এবং ডেলিভারি পর্যন্ত আমাদের নিজস্ব টিম সরাসরি তদারকি করে।" data-i18n-en="Every single crate is monitored by our own Barind orchard team from dawn picking to your Dhaka doorstep.">
+          প্রতিটি ক্যারেট বাগান থেকে সংগ্রহ, গ্রেডিং এবং ডেলিভারি পর্যন্ত আমাদের নিজস্ব টিম সরাসরি তদারকি করে।
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Bento 1: Full-Bleed Orchard Photo -->
+        <div class="bento-card bento-photo bento-span-7 reveal">
+          <img src="images/orchard-tree-mangoes.jpg" alt="Rajshahi Barind Orchard Trees" loading="lazy">
+          <div class="bento-photo-overlay">
+            <span class="glass-chip glass-chip-gold" style="width: fit-content; margin-bottom: 0.9rem;" data-i18n-bn="১০০% প্রাকৃতিক পরিপক্বতা" data-i18n-en="100% Natural Tree Maturity">১০০% প্রাকৃতিক পরিপক্বতা</span>
+            <h3 class="bento-title" data-i18n-bn="আগেভাগে পাড়া নয়—সঠিক সময়ে গাছে পাকা আম" data-i18n-en="Never Picked Early. Strictly Matured on the Branch.">আগেভাগে পাড়া নয়—সঠিক সময়ে গাছে পাকা আম</h3>
+            <p class="bento-text" data-i18n-bn="রাজশাহী জেলা প্রশাসনের ২০২৬ সরকারি সূচি মেনে প্রতিটি জাতের প্রাকৃতিক মিষ্টতা পূর্ণ হওয়ার পরই কেবল সংগ্রহ করা হয়।" data-i18n-en="Following the official 2026 Rajshahi Administration harvest calendar so natural sugars and aroma peak naturally.">
+              রাজশাহী জেলা প্রশাসনের ২০২৬ সরকারি সূচি মেনে প্রতিটি জাতের প্রাকৃতিক মিষ্টতা পূর্ণ হওয়ার পরই কেবল সংগ্রহ করা হয়।
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento 2: Dark Kinetic Stat -->
+        <div class="bento-card bento-dark bento-span-5 reveal reveal-delay-1">
+          <div class="bento-icon">
+            <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div>
+            <div class="bento-big-num">24–48h</div>
+            <h3 class="bento-title" data-i18n-bn="মধ্যস্বত্বভোগীহীন নাইট এক্সপ্রেস" data-i18n-en="Zero-Middleman Night Express">মধ্যস্বত্বভোগীহীন নাইট এক্সপ্রেস</h3>
+            <p class="bento-text" data-i18n-bn="কোনো আড়ত বা স্টোরেজের ঝামেলা নেই। ভোরে পাড়া আম রাতেই ঠাণ্ডা আবহাওয়ায় ঢাকায় রওনা দেয়।" data-i18n-en="Bypassing crowded wholesale markets completely—picked at dawn, dispatched at nightfall in cool air.">
+              কোনো আড়ত বা স্টোরেজের ঝামেলা নেই। ভোরে পাড়া আম রাতেই ঠাণ্ডা আবহাওয়ায় ঢাকায় রওনা দেয়।
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento 3: Warm Gold Guarantee -->
+        <div class="bento-card bento-gold bento-span-5 reveal">
+          <div class="bento-icon">
+            <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <h3 class="bento-title" data-i18n-bn="তাৎক্ষণিক ড্যামেজ রিপ্লেসমেন্ট" data-i18n-en="Instant Damage & Weight Guarantee">তাৎক্ষণিক ড্যামেজ রিপ্লেসমেন্ট</h3>
+            <p class="bento-text" data-i18n-bn="আনবক্সিংয়ের সময় একটি আমও থেঁতলে বা নষ্ট পাওয়া গেলে ছবি পাঠালেই সাথে সাথে ক্যাশব্যাক বা রিপ্লেসমেন্ট।" data-i18n-en="If even a single mango arrives bruised or under-weight, send a quick photo on WhatsApp for an immediate refund or replacement.">
+              আনবক্সিংয়ের সময় একটি আমও থেঁতলে বা নষ্ট পাওয়া গেলে ছবি পাঠালেই সাথে সাথে ক্যাশব্যাক বা রিপ্লেসমেন্ট।
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento 4: Ventilated Crate Photo Card -->
+        <div class="bento-card bento-photo bento-span-7 reveal reveal-delay-1">
+          <img src="images/packed-mango-crate.jpg" alt="Breathable Mango Crate" loading="lazy">
+          <div class="bento-photo-overlay">
+            <span class="glass-chip" style="width: fit-content; margin-bottom: 0.9rem;" data-i18n-bn="ফুড-গ্রেড কুশনিং প্যাক" data-i18n-en="Breathable Food-Grade Crates">ফুড-গ্রেড কুশনিং প্যাক</span>
+            <h3 class="bento-title" data-i18n-bn="বাতাস চলাচলযোগ্য ১০ ও ২০ কেজির প্রিমিয়াম ক্যারেট" data-i18n-en="Ventilated 10kg & 20kg Protective Crates">বাতাস চলাচলযোগ্য ১০ ও ২০ কেজির প্রিমিয়াম ক্যারেট</h3>
+            <p class="bento-text" data-i18n-bn="ভেতরে গরম না জমে আম যেন নিখুঁতভাবে পাকে, সেজন্য প্রতিটি স্তরে কাগজের সুরক্ষা স্তর ব্যবহার করা হয়।" data-i18n-en="Multi-layer paper cushioning and airflow slots prevent heat buildup so every fruit ripens evenly at home.">
+              ভেতরে গরম না জমে আম যেন নিখুঁতভাবে পাকে, সেজন্য প্রতিটি স্তরে কাগজের সুরক্ষা স্তর ব্যবহার করা হয়।
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Boutique Mango Collection with Flavor Matrix -->
+  <section class="section section-cream" id="varieties">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow" data-i18n-bn="২০২৬ প্রিমিয়াম কালেকশন" data-i18n-en="2026 Orchard Collection">২০২৬ প্রিমিয়াম কালেকশন</span>
+        <h2 class="sec-title" data-i18n-bn="বাছাইকৃত সেরা রাজশাহীর আম" data-i18n-en="Hand-Selected Rajshahi Cultivars">বাছাইকৃত সেরা রাজশাহীর আম</h2>
+        <p class="sec-desc" data-i18n-bn="প্রতিটি আমের স্বাদের মাত্রা দেখে আপনার পছন্দের ১০ কেজি বা ২০ কেজি ক্যারেট নির্বাচন করুন।" data-i18n-en="Compare sweetness, aroma, and juiciness profiles—then pick your 10kg or 20kg crate.">
+          প্রতিটি আমের স্বাদের মাত্রা দেখে আপনার পছন্দের ১০ কেজি বা ২০ কেজি ক্যারেট নির্বাচন করুন।
+        </p>
+      </div>
+
+      <!-- Filter Pills -->
+      <div class="filter-bar reveal">
+        <button class="filter-pill variety-filter-btn active" data-filter="all" data-i18n-bn="সব জাত (৬)" data-i18n-en="All Varieties (6)">সব জাত (৬)</button>
+        <button class="filter-pill variety-filter-btn" data-filter="gi" data-i18n-bn="জিআই স্বীকৃত (GI)" data-i18n-en="GI Certified">জিআই স্বীকৃত (GI)</button>
+        <button class="filter-pill variety-filter-btn" data-filter="early" data-i18n-bn="আগাম মে" data-i18n-en="Early May">আগাম মে</button>
+        <button class="filter-pill variety-filter-btn" data-filter="peak" data-i18n-bn="ভরা মৌসুম জুন" data-i18n-en="Peak June">ভরা মৌসুম জুন</button>
+        <button class="filter-pill variety-filter-btn" data-filter="late" data-i18n-bn="নাবি জুলাই" data-i18n-en="Late July">নাবি জুলাই</button>
+      </div>
+
+      <!-- Dynamic Catalog Grid -->
+      <div class="catalog-grid" id="varietyGrid"></div>
+    </div>
+  </section>
+
+  <!-- 6. Interactive 2026 Rajshahi Harvest Timeline -->
+  <section class="section" id="calendar">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow" data-i18n-bn="সরকারি ক্যালেন্ডার ২০২৬" data-i18n-en="Official 2026 Schedule">সরকারি ক্যালেন্ডার ২০২৬</span>
+        <h2 class="sec-title" data-i18n-bn="কোন আম কবে পাড়া হবে?" data-i18n-en="Official Rajshahi Harvest Timeline">কোন আম কবে পাড়া হবে?</h2>
+        <p class="sec-desc" data-i18n-bn="রাজশাহী জেলা প্রশাসন নির্ধারিত তারিখ অনুযায়ী আমাদের প্রি-বুকিং ও ডেলিভারি শিডিউল।" data-i18n-en="Authorized harvest release dates set by the Rajshahi District Administration—pre-book any batch early.">
+          রাজশাহী জেলা প্রশাসন নির্ধারিত তারিখ অনুযায়ী আমাদের প্রি-বুকিং ও ডেলিভারি শিডিউল।
+        </p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="filter-pill cal-filter-btn active" data-phase="all" data-i18n-bn="সম্পূর্ণ সূচি" data-i18n-en="Full Schedule">সম্পূর্ণ সূচি</button>
+        <button class="filter-pill cal-filter-btn" data-phase="early" data-i18n-bn="মে মাস (আগাম)" data-i18n-en="May (Early)">মে মাস (আগাম)</button>
+        <button class="filter-pill cal-filter-btn" data-phase="peak" data-i18n-bn="জুন মাস (ভরা মৌসুম)" data-i18n-en="June (Peak)">জুন মাস (ভরা মৌসুম)</button>
+        <button class="filter-pill cal-filter-btn" data-phase="late" data-i18n-bn="জুলাই মাস (নাবি)" data-i18n-en="July (Late)">জুলাই মাস (নাবি)</button>
+      </div>
+
+      <div class="timeline-grid" id="calendarGrid"></div>
+    </div>
+  </section>
+
+  <!-- 7. 4-Step Cold-Night Transit Journey -->
+  <section class="section section-cream" id="journey">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow" data-i18n-bn="ডেলিভারি প্রক্রিয়া" data-i18n-en="Cold-Night Logistics">ডেলিভারি প্রক্রিয়া</span>
+        <h2 class="sec-title" data-i18n-bn="ভোরের বাগান থেকে পরদিন আপনার টেবিলে" data-i18n-en="From Dawn Orchard to Next-Day Table">ভোরের বাগান থেকে পরদিন আপনার টেবিলে</h2>
+      </div>
+
+      <div class="journey-track">
+        <div class="journey-node reveal">
+          <span class="journey-num">01</span>
+          <div class="journey-ico">
+            <svg class="icon icon-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+          </div>
+          <span class="journey-time" data-i18n-bn="ভোর ০৫:৩০ টা" data-i18n-en="05:30 AM • Dawn">ভোর ০৫:৩০ টা</span>
+          <h3 class="journey-title" data-i18n-bn="শিশিরভেজা আম সংগ্রহ" data-i18n-en="Dew-Fresh Hand Picking">শিশিরভেজা আম সংগ্রহ</h3>
+          <p class="journey-desc" data-i18n-bn="রোদ ওঠার আগেই বোঁটাসহ পরিপক্ব আম বাছাই করে বাঁশের ঝুড়িতে সংগ্রহ।" data-i18n-en="Picked gently with stems intact before midday heat to lock in natural sweetness.">
+            রোদ ওঠার আগেই বোঁটাসহ পরিপক্ব আম বাছাই করে বাঁশের ঝুড়িতে সংগ্রহ।
+          </p>
+        </div>
+
+        <div class="journey-node reveal reveal-delay-1">
+          <span class="journey-num">02</span>
+          <div class="journey-ico">
+            <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          </div>
+          <span class="journey-time" data-i18n-bn="সকাল ১১:০০ টা" data-i18n-en="11:00 AM • Sorting">সকাল ১১:০০ টা</span>
+          <h3 class="journey-title" data-i18n-bn="গ্রেডিং ও ক্যারেট প্যাকিং" data-i18n-en="Export-Grade Crate Pack">গ্রেডিং ও ক্যারেট প্যাকিং</h3>
+          <p class="journey-desc" data-i18n-bn="দাগযুক্ত আম বাদ দিয়ে ফুড-গ্রেড কাগজে মুড়িয়ে ১০ ও ২০ কেজির ক্যারেটে প্যাক।" data-i18n-en="Strict visual grading followed by cushioned placement in ventilated crates.">
+            দাগযুক্ত আম বাদ দিয়ে ফুড-গ্রেড কাগজে মুড়িয়ে ১০ ও ২০ কেজির ক্যারেটে প্যাক।
+          </p>
+        </div>
+
+        <div class="journey-node reveal reveal-delay-2">
+          <span class="journey-num">03</span>
+          <div class="journey-ico">
+            <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M10 17h4V5H2v12h3"/><path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
+          </div>
+          <span class="journey-time" data-i18n-bn="রাত ০৯:০০ টা" data-i18n-en="09:00 PM • Dispatch">রাত ০৯:০০ টা</span>
+          <h3 class="journey-title" data-i18n-bn="নাইট এক্সপ্রেস ট্রানজিট" data-i18n-en="Cool Night Express">নাইট এক্সপ্রেস ট্রানজিট</h3>
+          <p class="journey-desc" data-i18n-bn="দিনের তাপ এড়িয়ে রাতের ঠাণ্ডা বাতাসে ডেডিকেটেড পরিবহনে সরাসরি ঢাকা যাত্রা।" data-i18n-en="Direct overnight highway transit to our Dhaka hub avoiding daytime heat.">
+            দিনের তাপ এড়িয়ে রাতের ঠাণ্ডা বাতাসে ডেডিকেটেড পরিবহনে সরাসরি ঢাকা যাত্রা।
+          </p>
+        </div>
+
+        <div class="journey-node reveal reveal-delay-3">
+          <span class="journey-num">04</span>
+          <div class="journey-ico">
+            <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <span class="journey-time" data-i18n-bn="পরবর্তী সকাল" data-i18n-en="Next Morning">পরবর্তী সকাল</span>
+          <h3 class="journey-title" data-i18n-bn="ঢাকা হোম ডেলিভারি" data-i18n-en="Dhaka Doorstep Drop">ঢাকা হোম ডেলিভারি</h3>
+          <p class="journey-desc" data-i18n-bn="ধানমন্ডি, গুলশান, উত্তরা, মিরপুরসহ পুরো ঢাকায় অক্ষত অবস্থায় হস্তান্তর।" data-i18n-en="Delivered fresh across Dhanmondi, Gulshan, Uttara, Mirpur & all Dhaka.">
+            ধানমন্ডি, গুলশান, উত্তরা, মিরপুরসহ পুরো ঢাকায় অক্ষত অবস্থায় হস্তান্তর।
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Dark Glass Live Order Tracker -->
+  <section class="section section-dark" id="tracking">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow" data-i18n-bn="লাইভ ট্র্যাকিং সিস্টেম" data-i18n-en="Live Telemetry">লাইভ ট্র্যাকিং সিস্টেম</span>
+        <h2 class="sec-title" data-i18n-bn="আপনার ক্যারেট এখন কোথায় আছে?" data-i18n-en="Track Your Crate in Real Time">আপনার ক্যারেট এখন কোথায় আছে?</h2>
+        <p class="sec-desc" data-i18n-bn="অর্ডার কোড বা ট্র্যাকিং নম্বর দিয়ে বাগান থেকে বাসা পর্যন্ত প্রতিটি ধাপ দেখুন।" data-i18n-en="Enter your Order Code or Tracking ID to follow every milestone from Rajshahi to Dhaka.">
+          অর্ডার কোড বা ট্র্যাকিং নম্বর দিয়ে বাগান থেকে বাসা পর্যন্ত প্রতিটি ধাপ দেখুন।
+        </p>
+      </div>
+
+      <div class="tracker-panel reveal">
+        <form class="tracker-form" onsubmit="handleTrackSubmit(event)">
+          <input type="text" class="tracker-input" id="trackerInput" placeholder="অর্ডার কোড লিখুন (যেমন: BA-8512)" value="BA-8512" required>
+          <button type="submit" class="btn-gold" style="padding: 0.9rem 1.8rem;">
+            <svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span data-i18n-bn="ট্র্যাক করুন" data-i18n-en="Track Crate">ট্র্যাক করুন</span>
+          </button>
+        </form>
+
+        <div class="quick-codes">
+          <span data-i18n-bn="ডেমো ট্রাই করুন:" data-i18n-en="Try sample codes:">ডেমো ট্রাই করুন:</span>
+          <button type="button" class="code-chip" onclick="quickTrack('BA-8512')">BA-8512</button>
+          <button type="button" class="code-chip" onclick="quickTrack('BA-8511')">BA-8511</button>
+          <button type="button" class="code-chip" onclick="quickTrack('TRK-98041')">TRK-98041</button>
+        </div>
+
+        <div id="trackerResultCard"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Customer Reviews & VIP Alert -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-eyebrow" data-i18n-bn="ভেরিফায়েড রিভিউ" data-i18n-en="Verified Buyers">ভেরিফায়েড রিভিউ</span>
+        <h2 class="sec-title" data-i18n-bn="ঢাকা জুড়ে ৪,২০০+ পরিবারের ভালোবাসা" data-i18n-en="Loved by 4,200+ Dhaka Families">ঢাকা জুড়ে ৪,২০০+ পরিবারের ভালোবাসা</h2>
+      </div>
+
+      <div class="reviews-grid" style="margin-bottom: 4.5rem;">
+        <article class="review-card reveal">
+          <div>
+            <div class="stars-row" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote" data-i18n-bn="“গত মৌসুমে ধানমন্ডির বাসার জন্য ২০ কেজির হিমসাগর নিয়েছিলাম। প্যাকেজিং এতটাই প্রিমিয়াম ছিল যে একটি আমও নষ্ট হয়নি। ঘ্রাণে পুরো ঘর ভরে গিয়েছিল!”" data-i18n-en="“Ordered a 20kg Himsagar crate to Dhanmondi. Packaging was spotless—zero bruised mangoes and the natural aroma filled our whole apartment.”">
+              “গত মৌসুমে ধানমন্ডির বাসার জন্য ২০ কেজির হিমসাগর নিয়েছিলাম। প্যাকেজিং এতটাই প্রিমিয়াম ছিল যে একটি আমও নষ্ট হয়নি। ঘ্রাণে পুরো ঘর ভরে গিয়েছিল!”
+            </p>
+          </div>
+          <div class="review-author">
+            <div class="author-ava">তা</div>
+            <div>
+              <div class="author-name">তানভীর আহমেদ</div>
+              <div class="author-meta">ধানমন্ডি, ঢাকা • ২০ কেজি হিমসাগর</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-1">
+          <div>
+            <div class="stars-row" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote" data-i18n-bn="“বাচ্চাদের জন্য ফরমালিনমুক্ত আসল আম খুঁজছিলাম। বরেন্দ্র আম থেকে ল্যাংড়া ও আম্রপালি নিয়ে দারুণ অভিজ্ঞতা হয়েছে। ঠিক সময়ে ডেলিভারি পেয়েছি।”" data-i18n-en="“Wanted genuinely chemical-free mangoes for my kids. Langra and Amrapali tasted like real childhood Rajshahi mangoes. Super punctual delivery.”">
+              “বাচ্চাদের জন্য ফরমালিনমুক্ত আসল আম খুঁজছিলাম। বরেন্দ্র আম থেকে ল্যাংড়া ও আম্রপালি নিয়ে দারুণ অভিজ্ঞতা হয়েছে। ঠিক সময়ে ডেলিভারি পেয়েছি।”
+            </p>
+          </div>
+          <div class="review-author">
+            <div class="author-ava">নু</div>
+            <div>
+              <div class="author-name">নুসরাত জাহান</div>
+              <div class="author-meta">বনানী, ঢাকা • ১০ কেজি ল্যাংড়া</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal reveal-delay-2">
+          <div>
+            <div class="stars-row" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote" data-i18n-bn="“অফিসের ক্লায়েন্টদের গিফট করার জন্য ৬টি ক্যারেট অর্ডার করেছিলাম। লাইভ ট্র্যাকিং আর গিফট নোটের ব্যবস্থা সবাই খুব পছন্দ করেছে।”" data-i18n-en="“Sent 6 crates as corporate gifts across Gulshan & Uttara. The live tracking link and neat crate presentation impressed every single recipient.”">
+              “অফিসের ক্লায়েন্টদের গিফট করার জন্য ৬টি ক্যারেট অর্ডার করেছিলাম। লাইভ ট্র্যাকিং আর গিফট নোটের ব্যবস্থা সবাই খুব পছন্দ করেছে।”
+            </p>
+          </div>
+          <div class="review-author">
+            <div class="author-ava">আ</div>
+            <div>
+              <div class="author-name">আসিফ মাহমুদ</div>
+              <div class="author-meta">উত্তরা, ঢাকা • কর্পোরেট গিফট</div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- VIP Harvest Alert Box -->
+      <div class="vip-card reveal">
+        <div class="vip-inner">
+          <span class="glass-chip glass-chip-gold" style="margin-bottom: 1rem;" data-i18n-bn="ভিআইপি হারভেস্ট এলার্ট" data-i18n-en="VIP Harvest Alert">ভিআইপি হারভেস্ট এলার্ট</span>
+          <h2 class="sec-title" style="color: #fff;" data-i18n-bn="নতুন ব্যাচ পাড়ার সাথে সাথেই খবর পান" data-i18n-en="First Access When Each Variety Ripens">নতুন ব্যাচ পাড়ার সাথে সাথেই খবর পান</h2>
+          <p class="sec-desc" style="color: rgba(255,255,255,0.72);" data-i18n-bn="হিমসাগর, ল্যাংড়া কিংবা গৌরমতির প্রথম তাজা চালানের আপডেট সরাসরি হোয়াটসঅ্যাপে পেতে আপনার নম্বর দিন।" data-i18n-en="Join our WhatsApp priority list for first-pick notifications and exclusive early-bird crate slots.">
+            হিমসাগর, ল্যাংড়া কিংবা গৌরমতির প্রথম তাজা চালানের আপডেট সরাসরি হোয়াটসঅ্যাপে পেতে আপনার নম্বর দিন।
+          </p>
+
+          <form class="vip-form" onsubmit="handleLeadSubmit(event)">
+            <input type="tel" class="vip-input" id="leadPhone" placeholder="হোয়াটসঅ্যাপ নম্বর (যেমন: 01711XXXXXX)" required>
+            <button type="submit" class="btn-gold">
+              <span data-i18n-bn="যুক্ত হোন" data-i18n-en="Notify Me">যুক্ত হোন</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <span class="brand-mark">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 22c4.5 0 8-3.5 8-8 0-4-2.5-7.5-6-9.5C12.5 3.6 11 2 11 2s-2.5 2-4 4.5C4.5 9 4 11.5 4 14c0 4.5 3.5 8 8 8Z"/></svg>
+            </span>
+            <span class="brand-copy">
+              <span class="brand-name">বরেন্দ্র আম • Barendra Aam</span>
+              <span class="brand-sub">Rajshahi Barind Direct</span>
+            </span>
+          </div>
+          <p style="font-size: 0.9rem; line-height: 1.7; max-width: 380px;" data-i18n-bn="রাজশাহী ও চাঁপাইনবাবগঞ্জের ঐতিহ্যবাহী বাগান থেকে রাসায়নিকমুক্ত গাছপাকা আম সরাসরি ঢাকার পরিবারের কাছে পৌঁছে দেওয়ার আধুনিক প্ল্যাটফর্ম।" data-i18n-en="Direct orchard-to-home platform delivering authentic, chemical-free Rajshahi Barind mangoes across Dhaka.">
+            রাজশাহী ও চাঁপাইনবাবগঞ্জের ঐতিহ্যবাহী বাগান থেকে রাসায়নিকমুক্ত গাছপাকা আম সরাসরি ঢাকার পরিবারের কাছে পৌঁছে দেওয়ার আধুনিক প্ল্যাটফর্ম।
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n-bn="আমের জাতসমূহ" data-i18n-en="Varieties">আমের জাতসমূহ</h4>
+          <ul class="footer-list">
+            <li><a href="#varieties">হিমসাগর (GI ক্ষীরশাপাতি)</a></li>
+            <li><a href="#varieties">গোপালভোগ (আগাম)</a></li>
+            <li><a href="#varieties">ল্যাংড়া ও আম্রপালি</a></li>
+            <li><a href="#varieties">ফজলি (GI) ও গৌরমতি</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n-bn="ডেলিভারি ও যোগাযোগ" data-i18n-en="Support & Delivery">ডেলিভারি ও যোগাযোগ</h4>
+          <ul class="footer-list">
+            <li><a href="#tracking">লাইভ অর্ডার ট্র্যাকিং</a></li>
+            <li><a href="#calendar">২০২৬ সরকারি আম ক্যালেন্ডার</a></li>
+            <li>WhatsApp: +880 1700-000000</li>
+            <li>Email: orders@barendraaam.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Barendra Aam (বরেন্দ্র আম). All rights reserved.</span>
+        <span data-i18n-bn="১০০% কেমিক্যাল ও কার্বাইড মুক্ত নিশ্চয়তা।" data-i18n-en="100% Carbide & Formalin Free Guarantee.">১০০% কেমিক্যাল ও কার্বাইড মুক্ত নিশ্চয়তা।</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="drawer-overlay" id="cartDrawerOverlay" onclick="closeCartDrawer()">
+    <aside class="cart-drawer" onclick="event.stopPropagation()" aria-label="Shopping Crate">
+      <div class="drawer-head">
+        <h3 style="font-size: 1.18rem; font-weight: 800; color: var(--forest-950);" data-i18n-bn="আপনার আমের ঝুড়ি" data-i18n-en="Your Mango Crate">আপনার আমের ঝুড়ি</h3>
+        <button class="close-btn" onclick="closeCartDrawer()" aria-label="Close Cart">✕</button>
+      </div>
+
+      <div class="drawer-body" id="cartDrawerItems"></div>
+
+      <div class="drawer-foot">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+          <span style="font-weight: 700; color: var(--ink-500);" data-i18n-bn="সাবটোটাল" data-i18n-en="Subtotal">সাবটোটাল</span>
+          <span id="cartDrawerSubtotal" style="font-size: 1.35rem; font-weight: 800; color: var(--forest-950);">৳০</span>
+        </div>
+        <button class="btn-gold" id="btnProceedCheckout" style="width: 100%;" onclick="openCheckoutModal()" disabled>
+          <span data-i18n-bn="ঢাকা চেকআউট সম্পন্ন করুন" data-i18n-en="Proceed to Dhaka Checkout">ঢাকা চেকআউট সম্পন্ন করুন</span>
+          <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Dhaka Checkout Modal -->
+  <div class="modal-overlay" id="checkoutModalOverlay" onclick="closeCheckoutModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 1rem; margin-bottom: 1.25rem; border-bottom: 1px solid var(--line-light);">
+        <h3 style="font-size: 1.3rem; font-weight: 800; color: var(--forest-950);" data-i18n-bn="ঢাকা হোম ডেলিভারি চেকআউট" data-i18n-en="Dhaka Home Delivery Checkout">ঢাকা হোম ডেলিভারি চেকআউট</h3>
+        <button class="close-btn" onclick="closeCheckoutModal()" aria-label="Close Checkout">✕</button>
+      </div>
+
+      <div id="checkoutModalContent">
+        <form id="checkoutForm" onsubmit="handleCheckoutSubmit(event)">
+          <div class="form-field">
+            <label class="form-lbl" data-i18n-bn="আপনার পূর্ণ নাম *" data-i18n-en="Full Name *">আপনার পূর্ণ নাম *</label>
+            <input type="text" class="form-inp" id="customerName" placeholder="যেমন: তানভীর আহমেদ" required>
+          </div>
+
+          <div class="form-field">
+            <label class="form-lbl" data-i18n-bn="মোবাইল নম্বর *" data-i18n-en="Mobile Number *">মোবাইল নম্বর *</label>
+            <input type="tel" class="form-inp" id="customerPhone" placeholder="যেমন: 01711XXXXXX" required>
+          </div>
+
+          <div class="form-field">
+            <label class="form-lbl" data-i18n-bn="ঢাকার ডেলিভারি এরিয়া *" data-i18n-en="Dhaka Delivery Zone *">ঢাকার ডেলিভারি এরিয়া *</label>
+            <select class="form-inp" id="checkoutDhakaArea" required>
+              <option value="inside">ধানমন্ডি / মোহাম্মদপুর / কলাবাগান (৳১২০)</option>
+              <option value="inside">গুলশান / বনানী / বারিধারা (৳১২০)</option>
+              <option value="inside">উত্তরা / বসুন্ধরা আ/এ / বাড্ডা (৳১২০)</option>
+              <option value="inside">মিরপুর / মতিঝিল / পুরান ঢাকা (৳১২০)</option>
+              <option value="suburb">ঢাকা উপশহর — সাভার / গাজীপুর / কেরানীগঞ্জ (৳১৮০)</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label class="form-lbl" data-i18n-bn="সম্পূর্ণ বাসার ঠিকানা *" data-i18n-en="Full Delivery Address *">সম্পূর্ণ বাসার ঠিকানা *</label>
+            <textarea class="form-inp" id="customerAddress" rows="2" placeholder="বাড়ি নং, রোড নং, ফ্ল্যাট নং..." required></textarea>
+          </div>
+
+          <div class="form-field">
+            <label class="form-lbl" data-i18n-bn="গিফট নোট (ঐচ্ছিক)" data-i18n-en="Gift Card Note (Optional)">গিফট নোট (ঐচ্ছিক)</label>
+            <input type="text" class="form-inp" id="customerGiftNote" placeholder="উপহার হিসেবে পাঠালে শুভেচ্ছা বার্তা লিখুন...">
+          </div>
+
+          <div class="form-field">
+            <label class="form-lbl" data-i18n-bn="পেমেন্ট মাধ্যম" data-i18n-en="Payment Method">পেমেন্ট মাধ্যম</label>
+            <div class="pay-grid">
+              <label class="pay-opt"><input type="radio" name="payment_method" value="cod" checked><span>ক্যাশ অন ডেলিভারি</span></label>
+              <label class="pay-opt"><input type="radio" name="payment_method" value="bkash"><span>বিকাশ (bKash)</span></label>
+              <label class="pay-opt"><input type="radio" name="payment_method" value="nagad"><span>নগদ (Nagad)</span></label>
+            </div>
+          </div>
+
+          <div class="summary-box">
+            <div class="summary-row">
+              <span data-i18n-bn="আমের মূল্য" data-i18n-en="Crates Subtotal">আমের মূল্য</span>
+              <span id="summarySubtotal">৳০</span>
+            </div>
+            <div class="summary-row">
+              <span data-i18n-bn="ঢাকা ডেলিভারি ফি" data-i18n-en="Dhaka Delivery Fee">ঢাকা ডেলিভারি ফি</span>
+              <span id="summaryDeliveryFee">৳১২০</span>
+            </div>
+            <div class="summary-row total">
+              <span data-i18n-bn="সর্বমোট প্রদেয়" data-i18n-en="Total Payable">সর্বমোট প্রদেয়</span>
+              <span id="summaryTotal">৳০</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-gold" style="width: 100%; padding: 1rem;">
+            <span data-i18n-bn="অর্ডার নিশ্চিত করুন" data-i18n-en="Confirm & Place Order">অর্ডার নিশ্চিত করুন</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Desktop WhatsApp Concierge -->
+  <a href="https://wa.me/8801700000000?text=Hello%20Barendra%20Aam%2C%20I%20want%20to%20order%20Rajshahi%20mangoes" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
+    <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span data-i18n-bn="হোয়াটসঅ্যাপ অর্ডার" data-i18n-en="WhatsApp Order">হোয়াটসঅ্যাপ অর্ডার</span>
+  </a>
+
+  <!-- Mobile Sticky Floating Dock -->
+  <div class="mobile-dock">
+    <a href="https://wa.me/8801700000000?text=Hello%20Barendra%20Aam" target="_blank" rel="noopener noreferrer" class="dock-wa" aria-label="WhatsApp">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+    <button class="dock-cart" id="mobileCartBtn" onclick="openCartDrawer()">
+      <svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+      <span data-i18n-bn="অর্ডার সম্পন্ন করুন (৳০)" data-i18n-en="Checkout (৳0)">অর্ডার সম্পন্ন করুন (৳০)</span>
+    </button>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

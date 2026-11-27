@@ -1,0 +1,66 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  lang?: string;
+  bodyClass?: string;
+  ogImage?: string;
+}
+
+const {
+  title = 'বরেন্দ্র আম (Barendra Aam) — রাজশাহীর খাঁটি আম সরাসরি ঢাকায়',
+  description = '১০০% কার্বাইড ও ফরমালিন মুক্ত রাজশাহীর বরেন্দ্র অঞ্চলের গাছপাকা আম ১০ কেজি ও ২০ কেজির নিরাপদ ক্যারেটে ২৪–৪৮ ঘণ্টায় ঢাকায় হোম ডেলিভারি।',
+  lang = 'bn',
+  bodyClass = 'antialiased bg-[#FAF8F3] text-[#0C1C13] pb-20 lg:pb-0 selection:bg-amber-200 selection:text-emerald-950',
+  ogImage = '/images/sliced-himsagar-mango.jpg',
+} = Astro.props;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Store',
+  name: 'Barendra Aam (বরেন্দ্র আম)',
+  description,
+  image: ogImage,
+  priceRange: '৳1400 - ৳3500',
+  areaServed: 'Dhaka, Bangladesh',
+};
+---
+
+<!doctype html>
+<html lang={lang} class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#041910" />
+
+    <!-- OpenGraph / Facebook & WhatsApp Share Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥭</text></svg>"
+    />
+    <title>{title}</title>
+  </head>
+  <body class={bodyClass}>
+    <slot />
+  </body>
+</html>
