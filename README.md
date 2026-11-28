@@ -1,5 +1,7 @@
 # Barendra Aam (বরেন্দ্র আম) — Rajshahi-to-Dhaka Mango Frontend
 
+**Live Demo:** [https://mango-sandy-nine.vercel.app/](https://mango-sandy-nine.vercel.app/)
+
 Unified, mobile-first **Astro + React + Tailwind CSS** frontend for **Barendra Aam (বরেন্দ্র আম)**, built with a clean relational SQL-style REST API contract (`API_CONTRACT.md`) and local mock database (`src/services/api.js`) so you can design and connect a PostgreSQL / Supabase / MySQL backend later with zero UI rewrites.
 
 ## Routes (`frontend/`)
